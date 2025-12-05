@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+</head>
+
+<body>
+
+  <h2>Student Registration Form</h2>
+
+  <form id="regForm">
+
+    <p>
+      Full Name: <br>
+      <input type="text" id="fullName">
+      <span id="nameError" style="color:red"></span>
+    </p>
+
+    <p>
+      Email: <br>
+      <input type="text" id="email">
+      <span id="emailError" style="color:red"></span>
+    </p>
+
+    <p>
+      Password: <br>
+      <input type="password" id="password">
+      <span id="passError" style="color:red"></span>
+    </p>
+
+    <p>
+      Confirm Password: <br>
+      <input type="password" id="confirmPassword">
+      <span id="confirmError" style="color:red"></span>
+    </p>
+
+    <p>
+      Phone Number: <br>
+      <input type="text" id="phone">
+      <span id="phoneError" style="color:red"></span>
+    </p>
+
+    <button type="submit">Submit</button>
+
+    <p id="success" style="color:green"></p>
+
+  </form>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

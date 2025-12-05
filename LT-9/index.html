@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Abu Sayem's Portfolio</h1>
+      <button id="themeToggle">Switch to Dark Mode</button>
+      <div id="greeting"></div>
+      <nav>
+        <ul>
+          <li><a href="#" onclick="showSection('about')">About</a></li>
+          <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+          <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="section active">
+        <h2>About Me</h2>
+        <p>
+          Hello! I am Abu Sayem, a student passionate about programming and
+          electronics. Welcome to my portfolio.
+        </p>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <ul>
+          <li>Digital Logic Design Project</li>
+          <li>Wave Energy Converter Simulation</li>
+          <li>Web Applications with Node.js & MongoDB</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form id="contactForm" onsubmit="return validateForm()">
+          <label for="name">Name:</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+          <span id="nameError" class="error"></span>
+
+          <label for="email">Email:</label>
+          <input type="text" id="email" placeholder="Enter your email" />
+          <span id="emailError" class="error"></span>
+
+          <label for="message">Message:</label>
+          <textarea id="message" placeholder="Enter your message"></textarea>
+          <span id="messageError" class="error"></span>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

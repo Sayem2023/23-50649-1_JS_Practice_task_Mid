@@ -1,0 +1,18 @@
+/* Light Mode */
+body {
+  background-color: #ffffff;
+  color: #222222;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header,
+footer {
+  padding: 20px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #222222;
+  color: #ffffff;
+}

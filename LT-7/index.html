@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Style Manipulation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <p id="textBlock">
+        This is a sample paragraph. Use the buttons below to change its style
+        dynamically.
+      </p>
+
+      <div class="buttons">
+        <button onclick="changeBackgroundColor()">
+          Change Background Color
+        </button>
+        <button onclick="increaseFontSize()">Increase Font Size</button>
+        <button onclick="centerText()">Center Text</button>
+        <button onclick="resetStyle()">Reset Style</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
